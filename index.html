@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rekha's Designs — Luxury Designer Fashion Boutique in Visakhapatnam</title>
+  <meta name="description" content="Rekha's Designs is a luxury designer clothing boutique in Visakhapatnam (Vizag), Andhra Pradesh, presenting exclusive ethnic couture, boutique collections, and personalized styling experiences.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <noscript><style>.page-curtain{display:none!important;}</style></noscript>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true">
+    <div class="curtain-crest">
+      <img class="curtain-logo" src="./assets/uploads/rekha-s-designs-gold-plum-logo.png" alt="">
+      <div class="curtain-bar"></div>
+    </div>
+  </div>
+  <div class="luxury-cursor" id="luxuryCursor" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand-link" href="./index.html" aria-label="Rekha's Designs Home">
+        <span class="brand-medallion">
+          <img src="./assets/uploads/rekha-s-designs-gold-plum-logo.png" alt="Rekha's Designs">
+        </span>
+        <span class="brand-wordmark">
+          <strong>REKHA'S DESIGNS</strong>
+          <span>Visakhapatnam · Couture</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="./index.html" aria-current="page">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./collections.html">Collections</a></li>
+          <li><a href="./services.html">Services</a></li>
+          <li><a href="./gallery.html">Gallery</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-gold btn-nav" data-wa-msg="Hello Rekha's Designs, I would like to explore your boutique collections." href="./contact.html" target="_blank" rel="noopener noreferrer">
+          WhatsApp Enquire
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="drawer-head">
+        <span class="brand-wordmark">
+          <strong>REKHA'S DESIGNS</strong>
+          <span>Visakhapatnam</span>
+        </span>
+        <button class="drawer-close" id="drawerCloseBtn" type="button" aria-label="Close menu">✕</button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="./index.html" aria-current="page">Home</a></li>
+        <li><a href="./about.html">About Us</a></li>
+        <li><a href="./collections.html">Collections</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-gold" data-wa-msg="Hello Rekha's Designs, I would like to enquire about your boutique designs." href="./contact.html" target="_blank" rel="noopener noreferrer">
+        WhatsApp Boutique
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. Full-Screen 3D WebGL Flowing Silk + Campaign Hero -->
+    <section class="hero-3d">
+      <div class="hero-bg-photo">
+        <img id="heroPhotoImg" src="./assets/generated/hero-couture.jpg" alt="Rekha's Designs burgundy and champagne gold couture campaign">
+      </div>
+      <div class="hero-canvas-layer" id="hero3dCanvas" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow js-hero-reveal">Visakhapatnam · Designer Fashion House</div>
+          <h1 class="hero-title js-hero-reveal">
+            Where Royal <em>Drapery</em> Meets Modern Grace
+          </h1>
+          <p class="hero-lead js-hero-reveal">
+            Welcome to <strong>Rekha's Designs</strong> — Visakhapatnam's destination for refined designer silhouettes, timeless traditional wear, and personalized boutique fashion experiences.
+          </p>
+          <div class="hero-ctas js-hero-reveal">
+            <a class="btn btn-gold" href="./collections.html">Shop Collection</a>
+            <a class="btn btn-glass" href="./about.html">Explore the Maison</a>
+          </div>
+          <div class="hero-badge-strip js-hero-reveal">
+            <span>Exclusive Boutique Edits</span>
+            <span>Personalized Styling</span>
+            <span>Vizag &amp; Across India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Signature Runway Preview (Horizontal Drift + 3D Tilt Cards) -->
+    <section class="section section-burgundy">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <div>
+            <div class="eyebrow">Signature Edit</div>
+            <h2 class="section-title">Curated <em>Boutique</em> Silhouettes</h2>
+          </div>
+          <a class="btn btn-glass" href="./collections.html">View All Collections →</a>
+        </div>
+
+        <div class="runway-overflow">
+          <div class="runway-track js-stagger-group" id="runwayTrack">
+            <article class="couture-card js-tilt js-stagger-item">
+              <div class="card-media">
+                <img src="./assets/generated/col-wine-lehenga.jpg" alt="Deep wine-burgundy embroidered designer lehenga" loading="lazy">
+                <span class="card-tag">Bridal &amp; Festive</span>
+              </div>
+              <div class="card-body">
+                <span class="card-cat">Couture Lehenga</span>
+                <h3 class="card-title">Meher Wine Lehenga</h3>
+                <p class="card-desc">Rich burgundy silhouette detailed with luminous antique champagne-gold artistry.</p>
+                <div class="card-actions">
+                  <a class="card-link" href="./collections.html">Explore Edit →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="couture-card js-tilt js-stagger-item">
+              <div class="card-media">
+                <img src="./assets/generated/col-champagne-saree.jpg" alt="Liquid champagne gold and ivory designer silk saree" loading="lazy">
+                <span class="card-tag">Signature Drape</span>
+              </div>
+              <div class="card-body">
+                <span class="card-cat">Designer Sarees</span>
+                <h3 class="card-title">Aurelia Tissue Saree</h3>
+                <p class="card-desc">Luminous champagne-gold and soft ivory silk woven for timeless evening grace.</p>
+                <div class="card-actions">
+                  <a class="card-link" href="./collections.html">Explore Edit →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="couture-card js-tilt js-stagger-item">
+              <div class="card-media">
+                <img src="./assets/generated/col-plum-anarkali.jpg" alt="Royal plum-burgundy designer silk Anarkali" loading="lazy">
+                <span class="card-tag">Boutique Edit</span>
+              </div>
+              <div class="card-body">
+                <span class="card-cat">Anarkali Couture</span>
+                <h3 class="card-title">Noor Plum Anarkali</h3>
+                <p class="card-desc">Floor-sweeping velvet-plum drape framed with refined golden zari motifs.</p>
+                <div class="card-actions">
+                  <a class="card-link" href="./collections.html">Explore Edit →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="couture-card js-tilt js-stagger-item">
+              <div class="card-media">
+                <img src="./assets/generated/col-ivory-couture.jpg" alt="Soft ivory and champagne gold contemporary Indian cape ensemble" loading="lazy">
+                <span class="card-tag">Contemporary</span>
+              </div>
+              <div class="card-body">
+                <span class="card-cat">Modern Couture</span>
+                <h3 class="card-title">Zoya Ivory Cape Set</h3>
+                <p class="card-desc">Soft ivory silk paired with sculptural gold threadwork for effortless elegance.</p>
+                <div class="card-actions">
+                  <a class="card-link" href="./collections.html">Explore Edit →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Editorial Maison Preview (Ivory Silk Contrast) -->
+    <section class="section section-ivory">
+      <div class="container split-grid">
+        <div class="editorial-portrait js-reveal">
+          <img class="js-parallax" src="./assets/generated/about-atelier.jpg" alt="Rekha's Designs burgundy velvet and champagne gold draped dress form">
+        </div>
+
+        <div class="editorial-copy js-reveal">
+          <div class="eyebrow">The Maison</div>
+          <h2 class="section-title">Crafted with Passion in <em>Visakhapatnam</em></h2>
+          <p>
+            <strong>Rekha's Designs</strong> was envisioned as an intimate destination where traditional Indian artistry meets refined contemporary elegance. Every silhouette reflects careful attention to drape, colour harmony, and individual expression.
+          </p>
+          <p>
+            From celebratory ensembles to serene boutique drapes, we welcome women across Vizag and India to experience designer clothing with personal warmth and elevated presentation.
+          </p>
+          <div style="margin-top: 2rem;">
+            <a class="btn btn-dark" href="./about.html">Read Our Story →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Boutique Experience Preview & Vizag Invitation -->
+    <section class="section section-burgundy">
+      <div class="container split-grid">
+        <div class="editorial-copy js-reveal">
+          <div class="eyebrow">Boutique Experience</div>
+          <h2 class="section-title">Personalised <em>Designer</em> Attention</h2>
+          <p>
+            Discover curated boutique collections and one-on-one styling guidance tailored around your occasion, silhouette preference, and fabric sensibilities.
+          </p>
+          <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.9rem;">
+            <a class="btn btn-gold" href="./services.html">Explore Services</a>
+            <a class="btn btn-glass" href="./contact.html">Visit Our Vizag Boutique</a>
+          </div>
+        </div>
+
+        <div class="editorial-portrait landscape js-reveal">
+          <img class="js-parallax" src="./assets/generated/services-styling.jpg" alt="Rekha's Designs luxury boutique salon interior">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="./index.html">
+            <span class="brand-medallion">
+              <img src="./assets/uploads/rekha-s-designs-gold-plum-logo.png" alt="Rekha's Designs">
+            </span>
+            <span class="brand-wordmark">
+              <strong>REKHA'S DESIGNS</strong>
+              <span>Visakhapatnam · India</span>
+            </span>
+          </a>
+          <p>A designer clothing boutique in Visakhapatnam dedicated to refined silhouettes, curated ethnic collections, and personalized fashion experiences.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./collections.html">Collections</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./contact.html">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a data-wa-msg="Hello Rekha's Designs, I would like to connect with your boutique." href="./contact.html" target="_blank" rel="noopener noreferrer">WhatsApp Enquiry</a></li>
+            <li><a data-call-link href="tel:+910000000000">Call Boutique</a></li>
+            <li><a href="./contact.html">Visakhapatnam, AP</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan">2026</span> Rekha's Designs. All rights reserved.</span>
+        <span>Visakhapatnam, Andhra Pradesh, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa-msg="Hello Rekha's Designs, I would like to enquire about your designer boutique collections." href="./contact.html" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <span class="wa-dot" aria-hidden="true"></span>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script type="module" src="./hero-3d.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
